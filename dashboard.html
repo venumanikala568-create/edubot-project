@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+</head>
+<body>
+
+<h1 id="welcome"></h1>
+
+<input type="text" id="question" placeholder="Ask something...">
+<button onclick="ask()">Send</button>
+
+<p id="answer"></p>
+
+<button onclick="goBack()">Back</button>
+
+<script src="script.js"></script>
+
+<script>
+  var name = localStorage.getItem("username");
+  document.getElementById("welcome").innerText = "Welcome, " + name;
+</script>
+
+</body>
+</html>
